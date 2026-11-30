@@ -12,11 +12,11 @@
     "test": "node scripts/check-references.mjs && node scripts/check-network-surface.mjs && node scripts/cross-verify-fixture.mjs && node scripts/check-svelte-mount.mjs && node scripts/check-tauri-parity.mjs"
   },
   "devDependencies": {
-    "@sveltejs/vite-plugin-svelte": "^7.3.1",
+    "@sveltejs/vite-plugin-svelte": "^7.3.2",
     "@tauri-apps/cli": "^2.0.0",
     "@tsconfig/svelte": "^5.0.8",
-    "svelte": "^5.57.2",
-    "svelte-check": "^4.0.0",
+    "svelte": "^5.59.2",
+    "svelte-check": "^4.7.8",
     "tslib": "^2.7.0",
     "typescript": "^5.6.2",
     "vite": "^8.3.4"
